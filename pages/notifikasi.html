@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- Favicons -->
+	<link href="../assets/img/icon.png" rel="icon">
+
+	<!-- Boxicons -->
+	<link href='https://unpkg.com/boxicons@2.0.9/css/boxicons.min.css' rel='stylesheet'>
+	<!-- Main CSS File -->
+	<link href="../assets/css/admin-style.css" rel="stylesheet">
+
+	<title>AdminHub</title>
+	<!-- framework CSS Files -->
+	<link href="../assets/framework/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+	<link href="../assets/framework/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+
+	<!-- SIDEBAR -->
+	<section id="sidebar">
+		<a href="#" class="brand textdecoration-none">
+			<div class="nav-logo">
+				<img src="../assets/img/icon.png">
+				<span>Admin Page</span>
+			</div>
+		</a>
+		<ul class="side-menu top">
+			<li >
+				<a href="dashboard.html" class="textdecoration-none">
+					<i class='bx bxs-dashboard' ></i>
+					<span class="text">Dashboard</span>
+				</a>
+			</li>
+			<li >
+				<a href="semuaRuangan.html" class="textdecoration-none">
+					<i class='bx bi bi-building' ></i>
+					<span class="text">Semua Ruangan</span>
+				</a>
+			</li>
+			<li >
+				<a href="ruanganTerpakai.html" class="textdecoration-none">
+					<i class='bx bi bi-building-fill-lock' ></i>
+					<span class="text">Ruangan Terpakai</span>
+				</a>
+			</li>
+			<li >
+				<a href="ruanganTidakTerpakai.html" class="textdecoration-none">
+					<i class='bx bi bi-building-fill-exclamation' ></i>
+					<span class="text">Ruangan Tidak Terpakai</span>
+				</a>
+			</li>
+			<li >
+				<a href="ruanganTerpinjam.html" class="textdecoration-none">
+					<i class='bx bi bi-building-check' ></i>
+					<span class="text">Ruangan Terpinjam</span>
+				</a>
+			</li>
+			<li class="active">
+				<a href="notifikasi.html" class="textdecoration-none">
+					<i class='bx bi bi-bell' ></i>
+					<span class="text">Notifikasi</span>
+				</a>
+			</li>
+			<li>
+				<a href="daftarAccount.html" class="textdecoration-none">
+					<i class="bx bi bi-person-circle"></i>
+					<span class="text">Daftar Acount</span>
+				</a>
+			</li>
+		</ul>
+		<ul class="side-menu" class="textdecoration-none">
+			<li>
+				<a href="../index.html" class="logout textdecoration-none">
+					<i class='bx bxs-log-out-circle' ></i>
+					<span class="text">Logout</span>
+				</a>
+			</li>
+		</ul>
+	</section>
+	<!-- SIDEBAR -->
+
+
+
+	<!-- CONTENT -->
+	<section id="content">
+		<!-- NAVBAR -->
+		<nav>
+			<i class='bx bx-menu' ></i>
+		</nav>
+		<!-- NAVBAR -->
+
+		<!-- MAIN -->
+		<main>
+			<div class="table-data">
+				<div class="order">
+					<div class="head">
+						<h3>Notifikasi</h3>
+					</div>
+					<table>
+						<thead>
+							<tr>
+								<th>ID Notifikasi</th>
+								<th>Waktu Peminjaman</th>
+								<th>No.Ruangan</th>
+								<th>Status</th>
+								<th>Detail</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>
+									<p style="margin-top: 18px;">ID 01</p>
+								</td>
+								<td>10:00 - 12:30 PM</td>
+								<td>KU 01 05</td>
+								<td><span class="status notverified">Belum terverifikasi</span></td>
+								<td><a href="detailNotifikasi.html" class="textdecoration-none">Lihat</a></td>
+							</tr>
+							<tr>
+								<td>
+									<p style="margin-top: 18px;">ID 02 </p>
+								</td>
+								<td>10:00 - 12:30 PM</td>
+								<td>KU 01 05</td>
+								<td><span class="status notverified">Belum terverifikasi</span></td>
+                                <td><a href="#" class="textdecoration-none">Lihat</a></td>
+							</tr>
+							<tr>
+								<td>
+									<p style="margin-top: 18px;">ID 03</p>
+								</td>
+								<td>10:00 - 12:30 PM</td>
+								<td>KU 01 05</td>
+								<td><span class="status notverified">Belum terverifikasi</span></td>
+                                <td><a href="#" class="textdecoration-none">Lihat</a></td>
+							</tr>
+							<tr>
+								<td>
+									<p style="margin-top: 18px;">ID 04</p>
+								</td>
+								<td>10:00 - 12:30 PM</td>
+								<td>KU 01 05</td>
+								<td><span class="status notverified">Belum terverifikasi</span></td>
+                                <td><a href="#" class="textdecoration-none">Lihat</a></td>
+							</tr>
+							<tr>
+								<td>
+									<p style="margin-top: 18px;">ID 05</p>
+								</td>
+								<td>10:00 - 12:30 PM</td>
+								<td>KU 01 05</td>
+								<td><span class="status notverified">Belum terverifikasi</span></td>
+                                <td><a href="#" class="textdecoration-none">Lihat</a></td>
+							</tr>
+							<tr>
+								<td>
+									<p style="margin-top: 18px;">ID 06</p>
+								</td>
+								<td>10:00 - 12:30 PM</td>
+								<td>KU 01 05</td>
+								<td><span class="status verified">Terverifikasi</span></td>
+                                <td><a href="#" class="textdecoration-none">Lihat</a></td>
+							</tr>
+							<tr>
+								<td>
+									<p style="margin-top: 18px;">ID 07</p>
+								</td>
+								<td>10:00 - 12:30 PM</td>
+								<td>KU 01 05</td>
+								<td><span class="status verified">Terverifikasi</span></td>
+                                <td><a href="#" class="textdecoration-none">Lihat</a></td>
+							</tr>
+							<tr>
+								<td>
+									<p style="margin-top: 18px;">ID 08</p>
+								</td>
+								<td>10:00 - 12:30 PM</td>
+								<td>KU 01 05</td>
+								<td><span class="status verified">Terverifikasi</span></td>
+                                <td><a href="#" class="textdecoration-none">Lihat</a></td>
+							</tr>
+							<tr>
+								<td>
+									<p style="margin-top: 18px;">ID 09</p>
+								</td>
+								<td>10:00 - 12:30 PM</td>
+								<td>KU 01 05</td>
+								<td><span class="status verified">Terverifikasi</span></td>
+                                <td><a href="#" class="textdecoration-none">Lihat</a></td>
+							</tr>
+							<tr>
+								<td>
+									<p style="margin-top: 18px;">ID 10</p>
+								</td>
+								<td>10:00 - 12:30 PM</td>
+								<td>KU 01 05</td>
+								<td><span class="status verified">Terverifikasi</span></td>
+                                <td><a href="#" class="textdecoration-none">Lihat</a></td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</main>
+		<!-- MAIN -->
+	</section>
+	<!-- CONTENT -->
+	
+
+	<script src="../assets/js/admin-script.js"></script>
+</body>
+</html>
